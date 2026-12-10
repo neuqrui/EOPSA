@@ -191,13 +191,10 @@ This repository is released under the Apache License 2.0. It includes a modified
 <a id="citation"></a>
 
 ```bibtex
-@misc{liu2026eopsaefficientonpolicyselfdistilled,
-  title         = {EOPSA: Efficient On-Policy Self-Distilled Safety Alignment},
-  author        = {Qirui Liu and Yichen Sun and Yan Wang and Yu Mi and Wei Cao and Yue Shen and Zhixuan Chu and Kui Ren},
-  year          = {2026},
-  eprint        = {2609.34519},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.AI},
-  url           = {https://arxiv.org/abs/2609.34519}
+@article{liu2026eopsa,
+  title={EOPSA: Efficient On-Policy Self-Distilled Safety Alignment},
+  author={Liu, Qirui and Sun, Yichen and Wang, Yan and Mi, Yu and Cao, Wei and Shen, Yue and Chu, Zhixuan and Ren, Kui},
+  journal={arXiv preprint arXiv:2609.34519},
+  year={2026}
 }
 ```
