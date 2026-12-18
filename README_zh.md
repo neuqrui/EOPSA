@@ -23,7 +23,9 @@
 
 ## 📣 动态
 
+- **[2026-12-17]** 🎉 EOPSA 被 **ICLR 2027** 录用！
 - **[2026-09-28]** [论文初版](https://arxiv.org/abs/2609.34519v1)提交至 arXiv。
+- **[2026-09-17]** 发布 [EOPSA 训练代码](https://github.com/neuqrui/EOPSA/commit/122a398d5e8bb3e0a8969c32fa1e714b3f2a5961)。
 - **[2026-08-08]** 开始在 Hugging Face [发布 EOPSA 模型权重](https://huggingface.co/collections/neuqrui/eopsa)。
 
 ## 🎬 演示

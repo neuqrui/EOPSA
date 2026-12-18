@@ -21,7 +21,9 @@
 
 ## 📣 News
 
+- **[2026-12-17]** 🎉 EOPSA was accepted at **ICLR 2027**!
 - **[2026-09-28]** Submitted the [first version of the paper](https://arxiv.org/abs/2609.34519v1) to arXiv.
+- **[2026-09-17]** Released the [EOPSA training code](https://github.com/neuqrui/EOPSA/commit/122a398d5e8bb3e0a8969c32fa1e714b3f2a5961).
 - **[2026-08-08]** Began releasing [EOPSA model checkpoints](https://huggingface.co/collections/neuqrui/eopsa) on Hugging Face.
 
 ## 🎬 Demo
