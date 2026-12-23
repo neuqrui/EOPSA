@@ -1,0 +1,111 @@
+1
+00:00:00,533 --> 00:00:03,333
+Can we make a language model safer
+
+2
+00:00:03,333 --> 00:00:05,633
+by training it on fewer tokens?
+
+3
+00:00:06,067 --> 00:00:09,333
+Imagine a student model starts an unsafe answer.
+
+4
+00:00:09,400 --> 00:00:10,900
+The longer it goes on,
+
+5
+00:00:10,900 --> 00:00:13,533
+the harder it is for a teacher to steer it back.
+
+6
+00:00:13,733 --> 00:00:17,200
+Now, swapping “supports” for “reinforces” barely changes the meaning.
+
+7
+00:00:17,267 --> 00:00:19,233
+But switching “then” to “but”
+
+8
+00:00:19,233 --> 00:00:21,067
+can change where the answer goes.
+
+9
+00:00:21,300 --> 00:00:24,400
+Training on every token can bury that signal.
+
+10
+00:00:24,733 --> 00:00:27,333
+EOPSA tackles both problems.
+
+11
+00:00:27,533 --> 00:00:29,800
+First, it measures how often the teacher
+
+12
+00:00:29,800 --> 00:00:32,067
+can still guide the student to a safe answer.
+
+13
+00:00:32,133 --> 00:00:35,767
+That rescue rate sets a limit on how far the student writes.
+
+14
+00:00:36,167 --> 00:00:39,167
+Then it picks out the tokens that matter for safety.
+
+15
+00:00:39,267 --> 00:00:41,567
+These can mark a change of direction,
+
+16
+00:00:41,567 --> 00:00:44,533
+reveal intent, or flag a risk.
+
+17
+00:00:44,933 --> 00:00:47,033
+The teacher sees the shorter response
+
+18
+00:00:47,033 --> 00:00:49,100
+and gets extra safety instructions.
+
+19
+00:00:49,400 --> 00:00:51,267
+Only the selected tokens
+
+20
+00:00:51,267 --> 00:00:53,433
+count toward the student’s training loss.
+
+21
+00:00:53,933 --> 00:00:55,467
+On the smaller model,
+
+22
+00:00:55,467 --> 00:00:58,600
+this cut rollout time by 49%.
+
+23
+00:00:58,867 --> 00:01:00,800
+On the 4-billion-parameter model,
+
+24
+00:01:00,800 --> 00:01:02,700
+the number of supervised tokens per sample
+
+25
+00:01:02,700 --> 00:01:05,600
+fell from about 644 to just 6.
+
+26
+00:01:06,000 --> 00:01:08,700
+Average safety rose nearly 4 percentage points,
+
+27
+00:01:08,700 --> 00:01:11,533
+while reasoning stayed close to its original level.
+
+28
+00:01:12,267 --> 00:01:16,567
+You can explore the code and try the models on GitHub.
