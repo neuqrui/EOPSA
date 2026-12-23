@@ -30,9 +30,11 @@
 
 ### EOPSA Project Overview
 
-https://github.com/user-attachments/assets/cd4840c5-0205-47fc-9f08-1a73866256a7
+English narration and captions · Unmute to hear the explanation.
 
-[Download the 1080p video (1:18)](https://github.com/neuqrui/EOPSA/raw/refs/heads/main/assets/demo/eopsa-overview.mp4)
+https://github.com/user-attachments/assets/6156a23e-b95f-4dcf-9a48-c35156413430
+
+[Download the 1080p video (1:18)](https://github.com/neuqrui/EOPSA/raw/refs/heads/main/assets/demo/eopsa-overview.mp4) · [English subtitles (SRT)](assets/demo/eopsa-overview.en.srt)
 
 ## 💡 Overview
 

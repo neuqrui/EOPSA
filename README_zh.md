@@ -30,8 +30,10 @@
 
 ## 🎬 演示
 
-https://github.com/user-attachments/assets/cd4840c5-0205-47fc-9f08-1a73866256a7
+英文讲解，配英文字幕。打开声音即可收听。
 
-[下载 1080p 视频（1 分 18 秒）](https://github.com/neuqrui/EOPSA/raw/refs/heads/main/assets/demo/eopsa-overview.mp4)
+https://github.com/user-attachments/assets/6156a23e-b95f-4dcf-9a48-c35156413430
+
+[下载 1080p 视频（1 分 18 秒）](https://github.com/neuqrui/EOPSA/raw/refs/heads/main/assets/demo/eopsa-overview.mp4) · [英文字幕（SRT）](assets/demo/eopsa-overview.en.srt)
 
 EOPSA 把 rollout 与梯度预算集中在**监督可靠**且**安全关键**的 token 上：Adaptive Rollout Scheduling 按 Teacher Rescue Rate 截断不可救后缀，Selective Distillation 只更新 `Pivot / Intent / Risk`。相对全序列 OPSD，rollout 计算约减半，反向传播约 2% 的 token。
